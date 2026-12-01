@@ -101,7 +101,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「你是我的文艺复兴。」 —— 我只喜欢你的人设
+> 「书上说，天下没有不散的筵席；不要怕，书上还说了，人生何处不相逢。」 —— 雪中悍刀行
 
 </details>
 <!-- quote:end -->
