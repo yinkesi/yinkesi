@@ -101,7 +101,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「我抱着你，就像抱着一枝柔弱的花骨朵，让我深深的感受到你是多么的无助。」 —— 原创
+> 「除了爱你，我什么都可以。」 —— 命运守护夜
 
 </details>
 <!-- quote:end -->
