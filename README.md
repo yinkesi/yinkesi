@@ -101,7 +101,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「落日的余晖洒落在人间，抹去的是不知道属于谁的忧愁。」 —— 自作
+> 「你看这个面他又长又宽~」 —— Kris Wu
 
 </details>
 <!-- quote:end -->
