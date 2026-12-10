@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「闪烁的灯光是我在异世界大声地呼唤你。」 —— 怪奇物语
+> 「时间在流淌，生活会改变，没什么是永恒。」 —— 神探夏洛克
 
 </details>
 <!-- quote:end -->
