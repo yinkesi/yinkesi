@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「时间在流淌，生活会改变，没什么是永恒。」 —— 神探夏洛克
+> 「未期之遇，不告而别。闻所闻而来，见所见即去。」 —— 老巴塔哥尼亚快车
 
 </details>
 <!-- quote:end -->
