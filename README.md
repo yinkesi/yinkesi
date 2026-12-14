@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「我的使命是用歌声给大家带来幸福。」 —— 薇薇 -萤石眼之歌-
+> 「你所耽误的现在，是将来永远得不到的曾经。」 —— 查理九世
 
 </details>
 <!-- quote:end -->
