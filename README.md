@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「你所耽误的现在，是将来永远得不到的曾经。」 —— 查理九世
+> 「我没有说谎，是爱情说谎，他带你来骗我说，渴望的，有可能，有希望。」 —— 临沂冈田武
 
 </details>
 <!-- quote:end -->
