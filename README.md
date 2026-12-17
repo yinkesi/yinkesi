@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「曾几何时，我们做了世上那最柔情的人，为一朵花低眉，为一朵云驻足，为一滴雨感动。」 —— Qihoo360
+> 「最最好的，与最最痛苦的，是一样的。」 —— 文学与少女
 
 </details>
 <!-- quote:end -->
