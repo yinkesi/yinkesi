@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「最最好的，与最最痛苦的，是一样的。」 —— 文学与少女
+> 「奋斗的目标就是为了躺平，就是为了过上不被闹钟叫醒的日子。」 —— 余华
 
 </details>
 <!-- quote:end -->
