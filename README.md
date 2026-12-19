@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「奋斗的目标就是为了躺平，就是为了过上不被闹钟叫醒的日子。」 —— 余华
+> 「在可疑的月亮里住着梦幻，不可企及者，失去了的时间，可能之物或不可能之物，两者是同一件事。」 —— 月亮
 
 </details>
 <!-- quote:end -->
