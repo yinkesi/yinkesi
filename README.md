@@ -93,14 +93,14 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 ## 🧾 最近动态
 
 <!-- events:start -->
-- `11.19` 复刻了 **[zhangshaoming-tongji/DIP](https://github.com/zhangshaoming-tongji/DIP)**
+- _暂无公开动态，快去写点代码～_
 <!-- events:end -->
 
 <!-- quote:start -->
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「在可疑的月亮里住着梦幻，不可企及者，失去了的时间，可能之物或不可能之物，两者是同一件事。」 —— 月亮
+> 「倘若末日将至，我愿与你相依。」 —— 歌曲Die With A Smile
 
 </details>
 <!-- quote:end -->
