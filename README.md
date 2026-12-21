@@ -93,14 +93,14 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 ## 🧾 最近动态
 
 <!-- events:start -->
-- _暂无公开动态，快去写点代码～_
+- `12.21` 给 **[anthropics/claude-code](https://github.com/anthropics/claude-code)**
 <!-- events:end -->
 
 <!-- quote:start -->
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「倘若末日将至，我愿与你相依。」 —— 歌曲Die With A Smile
+> 「我们都是参天大树，都能摘星揽月。」 —— Amazing Tree
 
 </details>
 <!-- quote:end -->
