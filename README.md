@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「我们都是参天大树，都能摘星揽月。」 —— Amazing Tree
+> 「——什么是孤独？——心里明明空荡荡的，却什么也装不下。」 —— 网易云
 
 </details>
 <!-- quote:end -->
