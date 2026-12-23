@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「——什么是孤独？——心里明明空荡荡的，却什么也装不下。」 —— 网易云
+> 「凡事都有偶然的凑巧，结果却又如宿命的必然。」 —— 边城
 
 </details>
 <!-- quote:end -->
