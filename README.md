@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「凡事都有偶然的凑巧，结果却又如宿命的必然。」 —— 边城
+> 「所谓觉悟，乃是在漆黑的荒原中，开辟出一条属于自己的星光大道！」 —— 意大利黑手党第二任教父
 
 </details>
 <!-- quote:end -->
