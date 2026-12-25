@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「所谓觉悟，乃是在漆黑的荒原中，开辟出一条属于自己的星光大道！」 —— 意大利黑手党第二任教父
+> 「笔锋所至群山动，剑气如虹贯日斜。」 —— 妤枍
 
 </details>
 <!-- quote:end -->
