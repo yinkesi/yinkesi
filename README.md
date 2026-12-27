@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「To be or not to be,this is a question.」 —— 哈姆莱特
+> 「我的唯一抉择，成为我宇宙的真理！」 —— 坎公骑冠剑
 
 </details>
 <!-- quote:end -->
