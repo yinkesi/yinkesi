@@ -100,7 +100,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「一旬败给年少轻狂的理想，二旬败给青涩无知的爱情，三旬败给沧桑寂寥的现实。」 —— 网易云热评
+> 「怀疑是最强大的敌人。」 —— 英雄联盟
 
 </details>
 <!-- quote:end -->
