@@ -93,6 +93,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 ## 🧾 最近动态
 
 <!-- events:start -->
+- `12.30` 推送 1 个提交至 **[yinkesi/DIP-final-project](https://github.com/yinkesi/DIP-final-project)**
 - `12.21` 给 **[anthropics/claude-code](https://github.com/anthropics/claude-code)**
 <!-- events:end -->
 
@@ -100,7 +101,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「不气盛能叫年轻人吗？」 —— 征服
+> 「顾青裴，你欠我一辈子，欠我两年半，欠我九百多个日日夜夜。」 —— 针锋对决
 
 </details>
 <!-- quote:end -->
