@@ -101,7 +101,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「顾青裴，你欠我一辈子，欠我两年半，欠我九百多个日日夜夜。」 —— 针锋对决
+> 「每天笑一笑对一个皇帝来说很重要，因为这有助于消化。」 —— 异人傲世录
 
 </details>
 <!-- quote:end -->
