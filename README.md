@@ -93,7 +93,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 ## 🧾 最近动态
 
 <!-- events:start -->
-- `12.30` 推送 1 个提交至 **[yinkesi/DIP-final-project](https://github.com/yinkesi/DIP-final-project)**
+- `01.02` 推送 1 个提交至 **[yinkesi/DIP-final-project](https://github.com/yinkesi/DIP-final-project)**
 - `12.21` 给 **[anthropics/claude-code](https://github.com/anthropics/claude-code)**
 <!-- events:end -->
 
@@ -101,7 +101,7 @@ Yinkesi — a removable, pure-white Claude-style skin for DeepSeek Harness Web
 <details>
 <summary>每日一句 · Daily Quote</summary>
 
-> 「每天笑一笑对一个皇帝来说很重要，因为这有助于消化。」 —— 异人傲世录
+> 「秋阴不散霜飞晚，留得枯荷听雨声。」 —— 宿骆氏亭寄怀崔雍崔衮
 
 </details>
 <!-- quote:end -->
